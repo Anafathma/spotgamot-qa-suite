@@ -1,4 +1,5 @@
 # SpotGamot QA Automation Suite
+![Playwright E2E Tests](https://github.com/Anafathma/spotgamot-qa-suite/actions/workflows/playwright.yml/badge.svg)
 
 Automated end-to-end (E2E) test suite for the **SpotGamot** web application, built with **Playwright** and the **Page Object Model (POM)** pattern to validate authentication, access control, medicine search, and store availability workflows.
 
